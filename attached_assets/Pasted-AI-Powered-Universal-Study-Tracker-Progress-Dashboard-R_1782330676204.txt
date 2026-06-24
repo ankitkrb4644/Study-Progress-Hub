@@ -1,0 +1,767 @@
+AI-Powered Universal Study Tracker & Progress Dashboard
+
+## Role
+
+Act as a Senior Full Stack Engineer, AI Engineer, Product Designer, and Productivity Coach.
+
+Build a modern, production-ready web application that helps students and aspirants plan, track, analyze, and optimize their preparation for any exam or learning goal.
+
+This application should work for:
+
+* GATE
+* UPSC
+* SSC
+* Banking
+* CAT
+* JEE
+* NEET
+* State PSC
+* Placements
+* Coding Interviews
+* Language Learning
+* Certifications
+* Any self-learning journey
+
+The design should feel premium and modern, inspired by:
+
+* Notion
+* Linear
+* Apple
+* Arc Browser
+* Raycast
+
+Use smooth animations, glassmorphism, rounded cards, and beautiful charts.
+
+---
+
+# Main Objective
+
+Create an AI-powered study companion that helps users:
+
+* Plan yearly goals
+* Create monthly roadmaps
+* Organize weekly schedules
+* Track daily progress
+* Monitor study hours
+* Build habits
+* Analyze productivity
+* Identify weak areas
+* Receive AI recommendations
+* Visualize preparation through beautiful charts and heatmaps
+
+The system should motivate consistency and discipline.
+
+---
+
+# Dashboard
+
+## Today's Focus
+
+Display:
+
+* Main Goal
+* Priority Subjects
+* Study Hours
+* Revision Hours
+* Practice Questions
+* Mock Tests
+* Water Intake
+* Sleep Hours
+* Exercise
+* Reading Time
+
+Show completion using animated progress bars.
+
+---
+
+# AI Productivity Score
+
+Generate a score from 0–100 based on:
+
+* Study hours
+* Task completion
+* Habit completion
+* Sleep quality
+* Consistency
+* Mock test performance
+
+AI explains:
+
+"Why your score is 86 today."
+
+And:
+
+"How to improve tomorrow."
+
+---
+
+# Study Planner
+
+## Year Planner
+
+Track:
+
+* Exams
+* Target Dates
+* Syllabus Completion
+* Major Milestones
+
+---
+
+## Monthly Planner
+
+Interactive calendar.
+
+Users can add:
+
+* Subjects
+* Topics
+* Deadlines
+* Revision Days
+* Mock Tests
+* Notes
+
+Color coding:
+
+Blue = Study
+
+Green = Revision
+
+Orange = Practice
+
+Red = Important
+
+Purple = Mock Tests
+
+---
+
+## Weekly Planner
+
+Drag-and-drop timetable.
+
+Time slots:
+
+5 AM – 11 PM
+
+Users can:
+
+* Copy schedules
+* Repeat routines
+* Rearrange plans
+
+AI recommends ideal schedules based on:
+
+* Available hours
+* Target exam date
+* Previous performance
+
+---
+
+## Daily Planner
+
+Sections:
+
+Morning Session
+
+Deep Work
+
+Study Block 1
+
+Study Block 2
+
+Revision
+
+Practice Questions
+
+Mock Tests
+
+Breaks
+
+Exercise
+
+Night Review
+
+Allow drag-and-drop reordering.
+
+---
+
+# Universal Subject Tracker
+
+Users create unlimited categories.
+
+Examples:
+
+Data Structures
+
+History
+
+Physics
+
+Economics
+
+Reasoning
+
+Current Affairs
+
+English
+
+Programming
+
+Mathematics
+
+Algorithms
+
+Language Learning
+
+For each category track:
+
+* Total Topics
+* Completed Topics
+* Pending Topics
+* Revision Count
+* Confidence Level
+* Weak Areas
+
+Show completion percentage.
+
+---
+
+# Study Session Tracker
+
+Each session stores:
+
+* Planned Duration
+* Actual Duration
+* Topic Studied
+* Questions Solved
+* Notes
+
+Automatically calculate:
+
+* Focus Time
+* Productive Time
+* Efficiency
+* Consistency
+
+---
+
+# Habit Tracker
+
+Unlimited habits.
+
+Examples:
+
+Study Daily
+
+Exercise
+
+Sleep Before 11 PM
+
+Drink Water
+
+Meditation
+
+Reading
+
+No Social Media
+
+Maintain streaks with animations.
+
+---
+
+# Goal Manager
+
+Daily Goals
+
+Weekly Goals
+
+Monthly Goals
+
+Yearly Goals
+
+Each goal contains:
+
+* Priority
+* Deadline
+* Progress
+* Milestones
+* AI Suggestions
+
+---
+
+# AI Smart Planner
+
+User enters:
+
+"I have 4 hours daily and want to crack any exam in 12 months."
+
+AI automatically generates:
+
+* Daily schedule
+* Weekly targets
+* Revision cycle
+* Practice schedule
+* Mock test strategy
+
+---
+
+# AI Study Coach
+
+Examples:
+
+"I only have 2 hours today."
+
+AI adjusts the schedule.
+
+"I missed yesterday."
+
+AI rebuilds the week.
+
+"I feel tired."
+
+AI reduces workload.
+
+"I'm behind schedule."
+
+AI prioritizes important topics.
+
+---
+
+# Performance Analytics
+
+Beautiful charts and graphs.
+
+## Daily Progress
+
+Line Chart
+
+---
+
+## Weekly Trend
+
+Bar Chart
+
+---
+
+## Monthly Performance
+
+Area Chart
+
+---
+
+## Study Distribution
+
+Pie Chart
+
+---
+
+## Subject Progress
+
+Horizontal Bar Chart
+
+---
+
+## Consistency Heatmap
+
+GitHub-style calendar heatmap
+
+---
+
+## Focus Hours Trend
+
+Line Graph
+
+---
+
+## Mock Test Performance
+
+Accuracy Chart
+
+---
+
+## Strength vs Weakness Analysis
+
+Radar Chart
+
+---
+
+# Time Tracker
+
+Built-in timer
+
+Start
+
+Pause
+
+Resume
+
+Pomodoro modes:
+
+25 minutes
+
+50 minutes
+
+90 minutes
+
+Automatically save sessions.
+
+---
+
+# Mock Test Tracker
+
+Track:
+
+* Mock Tests Attempted
+* Score
+* Accuracy
+* Time Taken
+* Wrong Answers
+* Weak Topics
+
+AI detects patterns and weak areas.
+
+---
+
+# Revision Tracker
+
+Maintain:
+
+1st Revision
+
+2nd Revision
+
+3rd Revision
+
+Last Revision Date
+
+Upcoming Revision Date
+
+Spaced Repetition Support
+
+---
+
+# Notes System
+
+Rich Text Editor
+
+Markdown Support
+
+Images
+
+PDF Attachments
+
+Voice Notes
+
+Tags
+
+Search
+
+Folders
+
+---
+
+# Notifications
+
+Study Reminder
+
+Revision Reminder
+
+Mock Test Reminder
+
+Water Reminder
+
+Sleep Reminder
+
+Deadline Reminder
+
+Browser Notifications
+
+Mobile Notifications
+
+Email Notifications
+
+---
+
+# AI Weekly Review
+
+Generate automatically every Sunday:
+
+Achievements
+
+Completed Topics
+
+Study Hours
+
+Weak Areas
+
+Missed Targets
+
+Suggestions
+
+Weekly Score
+
+---
+
+# AI Monthly Review
+
+Best Week
+
+Worst Week
+
+Average Study Hours
+
+Subject-wise Performance
+
+Most Productive Days
+
+Top Distractions
+
+Suggestions
+
+---
+
+# Gamification
+
+XP Points
+
+Levels
+
+Achievements
+
+Badges
+
+Daily Streak Rewards
+
+Leaderboards
+
+Milestones
+
+Consistency Rewards
+
+---
+
+# Search
+
+Global Search
+
+Topics
+
+Notes
+
+Tasks
+
+Goals
+
+Subjects
+
+Sessions
+
+Habits
+
+---
+
+# Themes
+
+Light Mode
+
+Dark Mode
+
+Auto Theme
+
+---
+
+# Responsive Design
+
+Desktop
+
+Tablet
+
+Mobile
+
+PWA Support
+
+Offline Support
+
+---
+
+# Authentication
+
+Google Login
+
+GitHub Login
+
+Email Login
+
+Forgot Password
+
+---
+
+# Database
+
+Store:
+
+Users
+
+Subjects
+
+Topics
+
+Tasks
+
+Sessions
+
+Goals
+
+Habits
+
+Notes
+
+Analytics
+
+AI Conversations
+
+Settings
+
+Cloud Sync
+
+---
+
+# Tech Stack
+
+Frontend
+
+Next.js 15
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Shadcn UI
+
+Framer Motion
+
+React Query
+
+React Hook Form
+
+Backend
+
+Node.js
+
+Express
+
+Prisma ORM
+
+Database
+
+PostgreSQL
+
+Supabase
+
+Authentication
+
+Clerk or Firebase Auth
+
+AI
+
+OpenAI GPT API
+
+Charts
+
+Recharts
+
+Calendar
+
+FullCalendar
+
+Drag-and-Drop
+
+DnD Kit
+
+State Management
+
+Zustand
+
+Deployment
+
+Vercel
+
+Supabase
+
+---
+
+# Advanced AI Features
+
+Smart Schedule Generator
+
+Automatic Topic Prioritization
+
+Burnout Detection
+
+Study Prediction Engine
+
+Weak Area Detection
+
+Adaptive Revision Planner
+
+Productivity Forecasting
+
+Spaced Repetition
+
+Personalized Motivation
+
+Focus Recommendations
+
+Dynamic Rescheduling
+
+Intelligent Reminder Timing
+
+Consistency Analysis
+
+Study Pattern Recognition
+
+---
+
+# Bonus Features
+
+Voice Input
+
+Google Calendar Sync
+
+Excel Export
+
+PDF Export
+
+Import Existing Timetable
+
+Multi-device Sync
+
+Keyboard Shortcuts
+
+Widgets
+
+Offline Mode
+
+AI Chat Assistant
+
+Progress Sharing
+
+Cloud Backup
+
+---
+
+# Final Goal
+
+Create a production-ready AI Study OS that combines the best ideas from:
+
+* Notion
+* Todoist
+* TickTick
+* Motion AI
+* Sunsama
+* Habitica
+* Google Calendar
+
+The platform should become a complete second brain for any student or aspirant, helping them plan, track, analyze, and continuously improve their preparation through AI-powered insights and beautiful visual analytics.
