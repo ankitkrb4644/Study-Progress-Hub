@@ -15,9 +15,9 @@ export function Scene3() {
   }, []);
 
   const cards = [
-    { type: 'Study', title: 'Thermodynamics', time: '2h 00m', color: 'bg-primary' },
-    { type: 'Practice', title: 'Calculus Mock', time: '1h 30m', color: 'bg-warning' },
-    { type: 'Revision', title: 'Organic Chem', time: '45m', color: 'bg-success' },
+    { type: 'Study', title: 'Java & Spring Boot', time: '2h 00m', color: 'bg-primary' },
+    { type: 'Practice', title: 'DSA Mock Test', time: '1h 30m', color: 'bg-warning' },
+    { type: 'Revision', title: 'Microservices', time: '45m', color: 'bg-success' },
   ];
 
   return (
