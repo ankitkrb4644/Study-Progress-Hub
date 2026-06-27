@@ -36,7 +36,7 @@ export function Scene6() {
           animate={phase >= 1 ? { opacity: 1, x: 0, scale: 1 } : { opacity: 0, x: 20, scale: 0.9 }}
           transition={{ type: 'spring', stiffness: 400, damping: 25, delay: 0.5 }}
         >
-          <p className="text-[1.5vw]">I don't understand the Carnot cycle concept in thermodynamics.</p>
+          <p className="text-[1.5vw]">When should I use REST vs gRPC in a Microservices architecture?</p>
         </motion.div>
 
         {/* AI Typing Indicator */}
@@ -66,7 +66,7 @@ export function Scene6() {
             <span className="font-bold text-[1vw] text-primary uppercase tracking-wider">AI Study Coach</span>
           </div>
           <p className="text-[1.5vw] text-white/90 leading-relaxed">
-            Think of the Carnot cycle as the most efficient engine theoretically possible. It has four steps: two isothermal (constant temp) and two adiabatic (no heat transfer). Let's break down step one...
+            Use REST for public APIs and browser clients — it's simple and widely supported. Choose gRPC for internal service-to-service calls where you need low latency and strong contracts. Let's map this to your project...
           </p>
         </motion.div>
       </div>
